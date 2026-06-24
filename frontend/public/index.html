@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B0B0B" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow" />
+
+    <!-- Primary SEO -->
+    <title>Nyaya AI — India's Legal Intelligence Platform | Hindi &amp; English</title>
+    <meta name="description" content="Nyaya AI — India's premier AI-powered legal document analyzer. Upload FIRs, court summons, contracts, and legal notices for instant analysis with IPC, CrPC, and Constitution references. Free, bilingual (Hindi + English)." />
+    <meta name="keywords" content="Legal AI India, Nyaya AI, AI Legal Assistant India, Legal Document Analyzer, FIR Analyzer, Hindi OCR legal, IPC CrPC analyzer, court notice explained, legal chatbot India, free legal help India" />
+    <link rel="canonical" href="https://nyaya-ai.vercel.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content="https://nyaya-ai.vercel.app/" />
+    <meta property="og:title"       content="Nyaya AI — India's Legal Intelligence Platform" />
+    <meta property="og:description" content="Upload legal documents and get instant AI-powered analysis with IPC, CrPC and Constitution references. Free, bilingual Hindi + English." />
+    <meta property="og:locale"          content="en_IN" />
+    <meta property="og:locale:alternate" content="hi_IN" />
+    <meta property="og:site_name"   content="Nyaya AI" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="Nyaya AI — Legal Intelligence Platform" />
+    <meta name="twitter:description" content="Free AI-powered Indian legal document analysis in Hindi and English. FIR, notices, contracts explained instantly." />
+
+    <!-- PWA -->
+    <link rel="manifest" href="%PUBLIC_URL%/site.webmanifest" />
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Nyaya AI",
+      "url": "https://nyaya-ai.vercel.app",
+      "applicationCategory": "LegalService",
+      "operatingSystem": "Web",
+      "description": "AI-powered Indian legal document analyzer supporting Hindi and English. Analyzes FIRs, court documents, contracts and legal notices with IPC, CrPC and Constitution references.",
+      "inLanguage": ["en-IN", "hi-IN"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+      "keywords": "legal AI India, FIR analyzer, IPC CrPC, Hindi OCR, legal notice explained",
+      "provider": { "@type": "Organization", "name": "Nyaya AI", "url": "https://nyaya-ai.vercel.app" }
+    }
+    </script>
+
+    <!-- Critical inline styles — prevent FOUC -->
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { background: #0B0B0B; }
+      body { margin: 0; background: #0B0B0B; color: #F5F0E8; font-family: 'Inter', system-ui, sans-serif; }
+      #root { min-height: 100vh; }
+      /* Splash fade-in */
+      #root { animation: _fadein 0.4s ease; }
+      @keyframes _fadein { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      <div style="background:#0B0B0B;color:#F5F0E8;text-align:center;padding:60px 20px;font-family:sans-serif;">
+        <h1>Nyaya AI</h1>
+        <p>Please enable JavaScript to use Nyaya AI — India's legal intelligence platform.</p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+  </body>
+</html>

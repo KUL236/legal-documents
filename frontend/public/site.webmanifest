@@ -1,0 +1,12 @@
+{
+  "name": "Nyaya AI — Legal Intelligence Platform",
+  "short_name": "Nyaya AI",
+  "description": "India's AI-powered legal document analyzer. Hindi & English. Free.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0B",
+  "theme_color": "#C9A84C",
+  "lang": "en-IN",
+  "categories": ["legal", "productivity", "utilities"],
+  "icons": []
+}
